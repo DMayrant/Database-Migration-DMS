@@ -71,3 +71,11 @@ variable "rds_monitoring_role_arn" {
   description = "IAM role ARN for RDS Enhanced Monitoring"
   type        = string
 }
+
+###########
+# SCT Tool
+###########
+variable "dms_sct_s3_role_arn" {
+  description = "IAM role for DMS Schema Conversion S3 access"
+  type        = string
+}
