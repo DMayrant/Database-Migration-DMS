@@ -1,4 +1,4 @@
-# ! /bin/bash 
+#!/bin/bash 
 
 # Check instance package manager 
 cat /etc/os-release
