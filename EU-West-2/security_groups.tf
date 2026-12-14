@@ -65,13 +65,13 @@ resource "aws_security_group" "diagnostic" {
     cidr_blocks = ["10.110.0.0/16"] # The CIDR block of the source VPC or On-Premise
   }
 
-# Outbound Rule to the Internet via NAT Gateway for downloads and updates 
+  # Outbound Rule to the Internet via NAT Gateway for downloads and updates 
   egress {
     description = "HTTPS outbound via NAT Gateway"
     from_port   = 443
     to_port     = 443
     protocol    = "tcp"
-    cidr_blocks = ["0.0.0.0/0"] 
+    cidr_blocks = ["0.0.0.0/0"]
   }
 
   egress {

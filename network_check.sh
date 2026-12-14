@@ -14,3 +14,10 @@ nc -zv <destination_database_endpoint> 5432
 
 # Secrets Manager endpoint check
 nc -zv <secrets_manager_endpoint> 443
+
+# Maria DB CLI tool install 
+command -v mysql || command -v mariadb || sudo dnf install -y mariadb105
+
+MYSQL_HOST=source-mysql-db.c6bo6amc81ug.us-east-1.rds.amazonaws.com
+
+mariadb --host="$MYSQL_HOST" --port=3306 --user=dbadmin --password --ssl sourcedb
