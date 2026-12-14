@@ -81,3 +81,10 @@ output "postgresql_secret_arn" {
   description = "RDS-managed master credentials secret ARN"
   value       = aws_db_instance.postgresql.master_user_secret[0].secret_arn
 }
+
+#################
+# DMS SCT S3 Role
+#################
+output "dms_sct_s3_role_arn" {
+  value = var.dms_sct_s3_role_arn
+}

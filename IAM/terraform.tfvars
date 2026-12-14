@@ -1,0 +1,1 @@
+dms_sct_bucket_name = "dms-schema-conversion-739786453678-eu-west-2"

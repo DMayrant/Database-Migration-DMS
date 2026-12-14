@@ -90,7 +90,7 @@ resource "aws_dms_migration_project" "sct" {
   target_data_provider_descriptor {
     data_provider_arn               = aws_dms_data_provider.postgresql.arn
     secrets_manager_secret_id       = aws_secretsmanager_secret.postgresql.arn
-    secrets_manager_access_role_arn = var.dms_secrets_role_arn
+    secrets_manager_access_role_arn = var.dms_secrets_role_arn 
   }
 
   schema_conversion_application_attributes {

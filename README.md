@@ -1,6 +1,6 @@
 # AWS Database Migration Service DMS 🏢
 
-AWS DMS is used during cloud migrations to move on-premise databases to AWS, or from one region to another. AWS DMS Schema Conversion and AWS Schema Conversion Tool (AWS SCT) are used to convert a legacy database on-premise to a more modern schema for AWS RDS during a heterogenous migration
+AWS DMS is used during cloud migrations to move on-premise databases to AWS, or from one region to another. AWS DMS Schema Conversion and AWS Schema Conversion Tool (AWS SCT) are used to convert a legacy database on-premise to a more modern schema for AWS RDS during a heterogenous migration 
 
 AWS DMS Serverless is a valuable approach for customers because AWS manages the provisioning, scaling, and maintenance of the underlying replication infrastructure, reducing operational overhead.
 

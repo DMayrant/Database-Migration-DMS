@@ -111,13 +111,13 @@ resource "aws_db_instance" "mysql" {
     aws_cloudwatch_log_group.mysql
   ]
 
-#####################################
-# Database Performance Monitoring
-#####################################
+  #####################################
+  # Database Performance Monitoring
+  #####################################
 
-performance_insights_enabled          = true
-performance_insights_retention_period = 465
-database_insights_mode                = "advanced"
+  performance_insights_enabled          = true
+  performance_insights_retention_period = 465
+  database_insights_mode                = "advanced"
 
   tags = {
     Name          = "source-mysql-db"

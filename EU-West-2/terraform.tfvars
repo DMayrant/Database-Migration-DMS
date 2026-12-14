@@ -18,3 +18,9 @@ dms_secrets_role_arn = "arn:aws:iam::739786453678:role/dms-secrets-manager-role"
 #####################################
 
 dms_replication_config_id = "mysql-to-postgresql"
+
+##################
+# DMS SCT S3 Role
+##################
+
+dms_sct_s3_role_arn = "arn:aws:iam::739786453678:role/dms-sct-s3-role"

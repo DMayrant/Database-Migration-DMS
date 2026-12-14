@@ -8,7 +8,7 @@ resource "aws_security_group" "mysql" {
     from_port   = 3306
     to_port     = 3306
     protocol    = "tcp"
-    cidr_blocks = ["10.115.0.0/16"] # Allow traffic from the destination VPC in London (EU-West-2)
+    cidr_blocks = ["10.115.0.0/16"] # Allow traffic from the target VPC in London (EU-West-2)
   }
 
   tags = {

@@ -22,6 +22,6 @@ data "terraform_remote_state" "london" {
   config = {
     bucket = "migration-dms-tfstate-2026"
     key    = "DMS-Migration/eu-west-2/terraform.tfstate"
-    region = "us-east-1" 
+    region = "us-east-1"
   }
 }
