@@ -4,6 +4,8 @@ AWS DMS is used during cloud migrations to move on-premise databases to AWS, or 
 
 AWS DMS Serverless is a valuable approach for customers because AWS manages the provisioning, scaling, and maintenance of the underlying replication infrastructure, reducing operational overhead.
 
+![image alt](https://github.com/DMayrant/Database-Migration-DMS/blob/main/AWS%20DMS.jpeg?raw=true)
+
 # S3 Backend bucket 🪣
 ```bash 
 aws s3api create-bucket \
